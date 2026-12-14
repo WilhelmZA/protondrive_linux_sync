@@ -4,6 +4,9 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Changed
+- The Unraid install notes point to the Community Applications listing, and the image pinning example uses a `<version>` placeholder instead of a release number.
+
 ## [0.10.0] - 2026-11-15
 
 ### Security

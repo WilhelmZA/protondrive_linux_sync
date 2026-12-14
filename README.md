@@ -260,13 +260,7 @@ The container image runs `neutronsync serve` and the browser interface together.
 
 ### Unraid
 
-Until NeutronSync is listed in Community Applications, add this template repository under **Apps → Settings → Template Repositories**:
-
-```
-https://github.com/WilhelmZA/unraid-templates
-```
-
-Install from the template (`ghcr.io/wilhelmza/neutronsync:latest`). The template lives in [WilhelmZA/unraid-templates](https://github.com/WilhelmZA/unraid-templates). **Web Password** is optional. On first visit, create a password using the setup code from the container log. Defaults map `/config` to `/mnt/user/appdata/neutronsync` and `/data` to `/mnt/user`; narrow `/data` to the shares you sync. See [`packaging/unraid/README.md`](packaging/unraid/README.md).
+NeutronSync is listed in Community Applications. Open **Apps**, search for NeutronSync and install it (`ghcr.io/wilhelmza/neutronsync:latest`). The template lives in [WilhelmZA/unraid-templates](https://github.com/WilhelmZA/unraid-templates). **Web Password** is optional. On first visit, create a password using the setup code from the container log. Defaults map `/config` to `/mnt/user/appdata/neutronsync` and `/data` to `/mnt/user`; narrow `/data` to the shares you sync. See [`packaging/unraid/README.md`](packaging/unraid/README.md).
 
 ### Plain Docker
 
@@ -312,7 +306,7 @@ Set `NEUTRONSYNC_WEB_AUTH=proxy` and terminate TLS/login at Traefik or Caddy. In
 
 Every release tag builds and signs `ghcr.io/wilhelmza/neutronsync:<version>` and `:edge`. Promoting a release to stable moves `:latest` to that version. Unraid follows `latest`, so it picks up promoted releases only.
 
-To follow every pre-release instead, set the Unraid **Repository** field (or the compose `image:`) to `ghcr.io/wilhelmza/neutronsync:edge`, or to a version tag such as `:0.10.0` to stay on one.
+To follow every pre-release instead, set the Unraid **Repository** field (or the compose `image:`) to `ghcr.io/wilhelmza/neutronsync:edge`, or to a version tag (`:<version>`, any release on the [releases page](https://github.com/WilhelmZA/protondrive_linux_sync/releases)) to stay on one.
 
 ## Updates
 
